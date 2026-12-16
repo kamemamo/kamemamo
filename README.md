@@ -13,7 +13,7 @@
 
 Apple Silicon の Mac（macOS 12 以降）で動きます。Windows 11 版もあります。
 
-**[ダウンロード（Mac）](https://github.com/kamemamo/nogreenback/releases/latest)** ・ [Windows 版](https://github.com/kamemamo/nogreenback/releases/tag/windows-v2.3.17) ・ [使い方](https://github.com/kamemamo/nogreenback#readme)
+**[ダウンロード（Mac）](https://github.com/kamemamo/nogreenback/releases/latest)** ・ [Windows 版](https://github.com/kamemamo/nogreenback/releases/tag/windows-v2.3.20) ・ [使い方](https://github.com/kamemamo/nogreenback#readme)
 
 ---
 
@@ -30,7 +30,7 @@ A Mac app that cuts the person out of a webcam image in real time, with no green
 
 Runs on Apple Silicon Macs with macOS 12 or later. A Windows 11 version is also available.
 
-**[Download (Mac)](https://github.com/kamemamo/nogreenback/releases/latest)** · [Windows version](https://github.com/kamemamo/nogreenback/releases/tag/windows-v2.3.17) · [How to use](https://github.com/kamemamo/nogreenback/blob/main/README.en.md)
+**[Download (Mac)](https://github.com/kamemamo/nogreenback/releases/latest)** · [Windows version](https://github.com/kamemamo/nogreenback/releases/tag/windows-v2.3.20) · [How to use](https://github.com/kamemamo/nogreenback/blob/main/README.en.md)
 
 ---
 
